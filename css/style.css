@@ -1,0 +1,127 @@
+*{
+    --main-bg-color:#fff;
+    --secondary-bg-color:#333;
+}
+*{
+    margin: 0;
+}
+body{
+    font-family: Verdana;
+    color: black;
+    background-color: greenyellow;
+}
+h1{
+    font-family: sans-serif;
+    font-size: 40px; 
+    font-weight: bold;
+    text-align:center;
+}
+h2{
+    font-family: serif;font-size:20px;text-decoration:underline;
+}
+p{
+    width:550px;
+    color:brown;
+}
+ul{
+    background-color: white;
+    color:blue;
+}
+li{
+    text-decoration: dotted;
+    font-style: italic;
+    color:black;
+}
+links{
+    text-decoration:double;
+}
+p{
+    margin-left: auto;
+    margin-right: auto;
+    width: 750px;
+}
+header{
+      display:flex;
+    justify-content: space-around;
+    align-items: left;
+    background: var(--secondary-bg-color);
+    color:var(--main-bg-color);
+    padding: 1rem;
+}
+nav ul{
+    display: flex;
+    list-style-type: none;
+    margin-right: 20px;
+}
+nav ul li{
+    margin: 0 5px;
+    border: 2px solid black;
+    padding: 5px;
+    color: var(--main-bg-color);
+}
+nav a{
+    text-decoration: none;
+    font-size: 1.5em;
+    border: 2px solid black;
+    padding: 5px;
+    color: black;
+    background-color: white;
+}
+nav a:hover{
+    color: white;
+    background: black;
+    transiton-all: 0.5s ease-in-out;
+}
+.dropdown{
+    display: none;
+    position: absolute;
+    top: 200%;
+    left:0;
+    background: #dfdbdf;
+    min-width: 200px;
+    z-index: 1000;
+}
+.nav-item:hover>.dropdown{
+    display: flex;
+    flex-direction: column;
+}
+.nav-item{
+    position:relative;
+    display: flex;
+    flex-direction: column;    
+}
+#about{
+    color:--main-bg-color;
+    text-align:center;
+}
+.project-logo{
+    display:flex;
+    flexwrap:wrap;
+}
+.spinner{
+    height:60px;
+    width: 60px;
+    border-color: #333;
+    border-top: 5px solid red;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+}
+@media screen and(max-width:600px){
+   nav ul{
+    display:flex;
+    flex-direction:column;
+   } 
+}
+.project-gallary{
+    dispay:flex;
+    flex-wrap:wrap;
+}
+.project-card{
+    min: width 300px;
+    margin:5px 30px;
+}
+@keyframes spin{
+    0% {
+        transform: rotate(360);
+    }
+}
